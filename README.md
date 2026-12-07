@@ -44,6 +44,7 @@ Four sprints of user stories, each with a `.csv` of the same stories ready to im
 - [`standards/`](./standards/) — the rule catalogs code is reviewed against (clean code, TypeScript, Jest, RESTful API, modular structure)
 - [`microservices-nestjs-guide.md`](./microservices-nestjs-guide.md) — microservices with NestJS handbook: boundaries, gateway, gRPC, RabbitMQ, outbox, sagas, caching, observability, resilience, testing
 - [`design-patterns-session.md`](./design-patterns-session.md) — design patterns session material
+- [`testing-session.md`](./testing-session.md) — automated testing in NestJS & Jest: 1-hour session plan, unit & integration handbook, concurrency testing, and `JT-###` labs
 - [`git-github-guide.md`](./git-github-guide.md) — git, GitHub and version control handbook: commits, branching, pull requests, code review, releases
 - [`readme-guide.md`](./readme-guide.md) — README handbook: what belongs in a README, and how to design and document the repo's coding style guide
 - [`student-grading-guide.md`](./student-grading-guide.md) — student evaluation & Google Sheets grading handbook: actual-code authorship audits, deliverables rubric, exact cell maps, formulas, and `gsheets` CLI rules
